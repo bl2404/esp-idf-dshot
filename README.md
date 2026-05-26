@@ -1,2 +1,4 @@
 # esp-idf-dshot
-esp-idf dshot example as a module
+This module contains code from:
+`/esp-idf/examples/peripherals/rmt/dshot_esc`
+CMakeLists.txt modified so it can be easly reused as a module
